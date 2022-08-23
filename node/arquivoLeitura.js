@@ -1,6 +1,7 @@
-const fs = require("fs");
+// const fs = require("fs");
+const fs = require('fs')
 
-const caminho = __dirname + "/arquivo.json";
+const caminho = __dirname + "/arquivo.jso";
 
 //leitura sincrona => na hora, PERIGOSO, pois trava o event loop
 const conteudo = fs.readFileSync(caminho, "utf-8");

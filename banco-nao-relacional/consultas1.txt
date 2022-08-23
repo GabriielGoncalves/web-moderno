@@ -1,0 +1,20 @@
+db.estados.find() - exibe todos os documentos da colecao 
+
+db.estados.find().pretty() - exibe todos os documentos da colecao de uma forma legivel
+
+db.estados.findOne() - exibe o primeiro documento da colecao 
+
+db.estados.findOne({sigla: "RJ"}) - exibe o primeiro documento da colecao que satisfaça o filtro
+
+db.estados.find({$or: [{sigla: "RJ"}, {sigla: "AC"}]}).pretty() - exibe os documentos da coleçao que tenha a sigla RJ ou AC, visto que o operador é o OR
+
+db.estados.find({populacao: {$exists: true}}).pretty()- exibe todos os elementos que tenham o atributo populacao
+
+db.estados.find().skip(1).limit(2) - exibe todos os documentos da colecao começando do 
+segundo item e mostrando apenas 2
+
+db.estados.count() - retorna a quantidade de documentos
+
+db.estados.find({sigla: "SP"}, {nome: 1, sigla: 1, _id: 0}) 
+db.estados.find({sigla: "SP"}, {"cidades.nome": 1, _id: 0})
+- a unica diferença do find é que nesse caso passando um segundo objeto com as propriedades, o 1 irá retornar o atributo e o 0 não

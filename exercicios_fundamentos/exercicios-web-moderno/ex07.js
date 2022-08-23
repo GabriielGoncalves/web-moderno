@@ -1,0 +1,2 @@
+//Crie uma função que receba quatro números como parametro (número, minimo, maximo, inclusivo) e retorne se o parametro número (o primeiro) está entre minimo e maximo. Quando o parametro inclusivo for true, tenha "entre" como inclusivo, ou seja, considerando se numero é igual a minimo ou maximo. Caso o parametro inclusivo nao seja informado, seu valor padrao deverá ser false, portanto a logica será exclusiva, nao considerando se o numero é igual a minimo ou a maximo
+
