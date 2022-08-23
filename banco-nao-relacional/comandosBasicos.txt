@@ -1,0 +1,15 @@
+help
+cls - limpa o console
+show dbs - exibe todos os bancos de dados
+use wm - começa usar um banco de dados, mesmo que nao estiver criado
+show dbs - exibe todos os bancos de dados sem o banco que está usando, visto que ele ainda nao foi criado
+db.createCollection('estados') - cria uma collection no banco vm 
+show dbs - exibe todos os bancos de dados com o db vm que foi criado a collection tabela
+show collections - - exibe todos as coleçoes
+db.createCollection('Estados') - cria a tabela Estados, visto que nao é igual a da linha 6
+show collections - exibe todos as coleções
+db.Estados.drop() - apaga
+show collections - exibe todos as coleções
+db.estados.drop() - apaga
+show collections - exibe todos as coleções
+show dbs - exibe todos os bancos de dados

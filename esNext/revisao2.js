@@ -2,7 +2,7 @@
 const soma = (a,b) => a + b
 console.log(soma(2,3))
 
-//Arrow Function (this)
+//Arrow Function (this) -> funcoes arrow apontam pra onde foram escritas, portanto this na linha 6 aponta para exports, pois foi escrita dentro do node 
 const lexico1 = () => console.log(this === exports) //diferente das function declarations, as arrow function os this nao variam, mesmo que faça o bind
 const lexico2 = lexico1.bind({})
 
